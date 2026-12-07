@@ -1,1 +1,1 @@
-holidays==0.109
+holidays==0.110
